@@ -1,1 +1,52 @@
-<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>grapisuni.vc.ci</title></head><body style="font-family:sans-serif;text-align:center;padding-top:20vh"><h1>grapisuni.vc.ci</h1><p>Hello.</p></body></html>
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>grapisuni</title>
+<meta name="description" content="grapisuni 的個人小站">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<main class="wrap">
+  <header class="hero">
+    <img class="logo" src="/assets/logo.svg" alt="grapisuni logo" width="96" height="112">
+    <h1 class="wordmark">grapisuni</h1>
+    <p class="tag">一顆葡萄的小站</p>
+  </header>
+
+  <nav class="links">
+    <a class="btn" href="/blog/"><span>博客</span><small>Blog</small></a>
+    <a class="btn" href="/picks/"><span>站主推薦</span><small>Picks</small></a>
+  </nav>
+
+  <section class="panel" aria-label="訪客資訊">
+    <div class="row">
+      <span class="k">香港時間</span>
+      <span class="v mono" id="hkt">--:--:--</span>
+    </div>
+    <div class="row">
+      <span class="k">你的 IP</span>
+      <span class="v mono" id="ip">查詢中…</span>
+    </div>
+    <div class="row">
+      <span class="k">位置 / 網絡</span>
+      <span class="v" id="loc">—</span>
+    </div>
+    <div class="row">
+      <span class="k">IP 狀態</span>
+      <span class="v" id="status">—</span>
+    </div>
+    <div class="row">
+      <span class="k">純淨度</span>
+      <span class="v"><span class="bar"><i id="bar"></i></span><b id="score">—</b></span>
+    </div>
+    <p class="note" id="note">純淨度依 IP 是否為機房、VPN、代理、Tor 及濫用紀錄估算，僅供參考。</p>
+  </section>
+
+  <footer>© <span id="y"></span> grapisuni.vc.ci</footer>
+</main>
+<script src="/assets/app.js" defer></script>
+</body>
+</html>
