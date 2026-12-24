@@ -160,11 +160,17 @@
 
     var net = asnName || companyName || '';
     var netSub = '';
-    if (asnNum && companyName && companyName !== asnName) netSub = asnNum + ' · ' + companyName;
+    // 有些 ISP 的 company 欄位只是代號（例如 "NET 94 118 202 0 23"），太短或像編號就略過
+    var companyReal = companyName.replace(/[^A-Za-z\u4e00-\u9fff]/g, '').length >= 4;
+    if (asnNum && companyName && companyReal && companyName !== asnName) netSub = asnNum + ' · ' + companyName;
     else if (asnNum) netSub = asnNum;
-    else if (companyName && companyName !== asnName) netSub = companyName;
+    else if (companyName && companyReal && companyName !== asnName) netSub = companyName;
 
-    var place = [city, region, country].filter(Boolean).join(' · ');
+    var placeParts = [];
+    [city, region, country].forEach(function (t) {
+      if (t && placeParts.indexOf(t) === -1) placeParts.push(t);
+    });
+    var place = placeParts.join(' · ');
 
     return {
       ip: ip, city: city, region: region, country: country, cc: cc, tz: tz, hostname: hostname,

@@ -737,16 +737,12 @@ svg { display: block; }
   letter-spacing: -0.03em;
   line-height: 1.15;
   word-break: break-all;
-  background: linear-gradient(100deg, #ffffff 8%, #dcd0ff 58%, #b6a3ff 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-  -webkit-text-fill-color: transparent;
+  color: #f8f5ff;
+  text-shadow: 0 0 26px rgba(139, 92, 246, 0.38);
 }
 .ip-value.is-error {
-  background: none;
-  -webkit-text-fill-color: #fda4af;
   color: #fda4af;
+  text-shadow: none;
   font-size: clamp(1.3rem, 2.6vw, 1.7rem);
   font-family: var(--font-sans);
 }
