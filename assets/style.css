@@ -1197,6 +1197,7 @@ svg { display: block; }
   .wrap { padding: 14px 14px 26px; }
   .card { padding: 20px; border-radius: 20px; }
   .bento {
+    grid-template-columns: minmax(0, 1fr);
     gap: 12px;
     grid-template-areas:
       "hero"
@@ -1210,6 +1211,7 @@ svg { display: block; }
       "status";
   }
   .page-bento {
+    grid-template-columns: minmax(0, 1fr);
     grid-template-areas:
       "empty"
       "side";
