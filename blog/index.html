@@ -1,2 +1,89 @@
-<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>博客 · grapisuni</title><link rel="icon" href="/assets/logo.svg" type="image/svg+xml"><link rel="stylesheet" href="/assets/style.css"></head>
-<body><main class="wrap page"><a class="back" href="/">← 返回首頁</a><h1>博客 <small style="color:var(--mut);font-size:16px">Blog</small></h1><section class="panel"><p>文章整理中，敬請期待。</p></section><footer>© grapisuni.vc.ci</footer></main></body></html>
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>博客 · grapisuni</title>
+<meta name="description" content="grapisuni 的博客 — 隨筆、筆記與日常。">
+<meta name="theme-color" content="#09070f">
+<link rel="icon" href="/assets/logo.svg?v=2" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&amp;family=Noto+Sans+TC:wght@400;500;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=2">
+</head>
+<body>
+<div class="backdrop" aria-hidden="true"><i class="orb orb-a"></i><i class="orb orb-b"></i></div>
+
+<header class="topbar">
+  <div class="nav">
+    <a class="brand" href="/" aria-label="grapisuni 首頁">
+      <img src="/assets/logo.svg?v=2" alt="" width="26" height="30">
+      <span>grapisuni</span>
+    </a>
+    <nav class="navlinks" aria-label="主導航">
+      <a href="/">首頁</a>
+      <a href="/blog/" aria-current="page">博客</a>
+      <a href="/picks/">站主推薦</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="page-head">
+    <a class="back" href="/">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg>
+      返回首頁
+    </a>
+    <p class="page-eyebrow mono">GRAPISUNI · JOURNAL</p>
+    <h1 class="page-title">博客 <span>Blog</span></h1>
+    <p class="page-lede">隨筆、筆記與日常，都會慢慢收進這裡。</p>
+  </div>
+
+  <div class="chips" role="group" aria-label="文章分類">
+    <button class="chip is-active" type="button" data-filter="all" aria-pressed="true">全部</button>
+    <button class="chip" type="button" data-filter="essay" aria-pressed="false">隨筆</button>
+    <button class="chip" type="button" data-filter="tech" aria-pressed="false">技術</button>
+    <button class="chip" type="button" data-filter="life" aria-pressed="false">生活</button>
+  </div>
+
+  <div class="bento page-bento">
+    <section class="card empty-card" aria-live="polite">
+      <span class="empty-glow" aria-hidden="true"></span>
+      <span class="empty-badge mono">COMING SOON</span>
+      <span class="icon-tile empty-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+      </span>
+      <h2 class="empty-title">文章整理中，敬請期待。</h2>
+      <p class="empty-sub" id="empty-sub" data-all="這裡會放隨筆、技術筆記與生活片段。" data-none="「{label}」分類暫時還沒有文章，之後會慢慢補上。">這裡會放隨筆、技術筆記與生活片段。</p>
+      <div class="empty-dots" aria-hidden="true"><i></i><i></i><i></i></div>
+    </section>
+
+    <aside class="card side-card" aria-label="其他頁面">
+      <div class="card-head">
+        <span class="label">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9Z"/><path d="M19 16l.7 1.8 1.8.7-1.8.7L19 21l-.7-1.8-1.8-.7 1.8-.7Z"/></svg>
+          逛逛另一邊
+        </span>
+      </div>
+      <a class="side-link" href="/picks/">
+        <span><small>PICKS</small><strong>站主推薦</strong></span>
+        <span class="feature-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span>
+      </a>
+      <a class="side-link" href="/">
+        <span><small>HOME</small><strong>回到首頁</strong></span>
+        <span class="feature-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span>
+      </a>
+    </aside>
+  </div>
+
+  <footer class="site-foot">
+    <span>© <span id="y">2026</span> grapisuni.vc.ci</span>
+    <span class="foot-dot" aria-hidden="true"></span>
+    <span class="foot-mono">HKT · UTC+8</span>
+  </footer>
+</main>
+
+<script src="/assets/app.js?v=2" defer></script>
+</body>
+</html>
